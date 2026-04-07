@@ -1,0 +1,2 @@
+obj\Debug\net10.0-windows/Astro.cs \
+obj\Debug\net10.0-windows/AstroGrpc.cs: ../proto/astro.proto

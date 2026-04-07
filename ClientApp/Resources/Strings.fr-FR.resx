@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Système de traitement astronomique</value>
+  </data>
+  <data name="MenuLanguage" xml:space="preserve">
+    <value>Langue</value>
+  </data>
+  <data name="MenuEnglish" xml:space="preserve">
+    <value>Anglais</value>
+  </data>
+  <data name="MenuFrench" xml:space="preserve">
+    <value>Français</value>
+  </data>
+  <data name="MenuGerman" xml:space="preserve">
+    <value>Allemand</value>
+  </data>
+  <data name="MenuTheme" xml:space="preserve">
+    <value>Thème</value>
+  </data>
+  <data name="MenuNightMode" xml:space="preserve">
+    <value>Mode nuit</value>
+  </data>
+  <data name="MenuBackgroundColor" xml:space="preserve">
+    <value>Couleur d’arrière-plan</value>
+  </data>
+  <data name="MenuFont" xml:space="preserve">
+    <value>Police</value>
+  </data>
+  <data name="MenuCustomise" xml:space="preserve">
+    <value>Personnaliser</value>
+  </data>
+  <data name="MenuBackgroundColour" xml:space="preserve">
+    <value>Changer la couleur d’arrière-plan</value>
+  </data>
+  <data name="MenuLabelColour" xml:space="preserve">
+    <value>Changer la couleur des libellés</value>
+  </data>
+  <data name="MenuTextBoxColour" xml:space="preserve">
+    <value>Changer la couleur des zones de texte</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>À propos</value>
+  </data>
+  <data name="MenuAboutApp" xml:space="preserve">
+    <value>Informations sur l’application</value>
+  </data>
+  <data name="MenuLightTheme" xml:space="preserve">
+    <value>Thème clair</value>
+  </data>
+  <data name="MenuDarkTheme" xml:space="preserve">
+    <value>Thème sombre</value>
+  </data>
+  <data name="MenuBlueTheme" xml:space="preserve">
+    <value>Thème bleu</value>
+  </data>
+  <data name="GrpVelocity" xml:space="preserve">
+    <value>Vitesse de l’étoile (effet Doppler)</value>
+  </data>
+  <data name="GrpDistance" xml:space="preserve">
+    <value>Distance de l’étoile (parallaxe)</value>
+  </data>
+  <data name="GrpTemperature" xml:space="preserve">
+    <value>Conversion de température (°C vers K)</value>
+  </data>
+  <data name="GrpRadius" xml:space="preserve">
+    <value>Horizon des événements du trou noir (rayon de Schwarzschild)</value>
+  </data>
+  <data name="LblStarVelocity" xml:space="preserve">
+    <value>Vitesse de l’étoile</value>
+  </data>
+  <data name="LblStarDistance" xml:space="preserve">
+    <value>Distance de l’étoile</value>
+  </data>
+  <data name="LblTemperatureKelvin" xml:space="preserve">
+    <value>Température (Kelvin)</value>
+  </data>
+  <data name="LblEventHorizon" xml:space="preserve">
+    <value>Horizon des événements</value>
+  </data>
+  <data name="LblResult" xml:space="preserve">
+    <value>Résultat</value>
+  </data>
+  <data name="LblObserved" xml:space="preserve">
+    <value>Longueur d’onde observée (nm):</value>
+  </data>
+  <data name="LblRest" xml:space="preserve">
+    <value>Longueur d’onde au repos (nm):</value>
+  </data>
+  <data name="LblVelocity" xml:space="preserve">
+    <value>Vitesse radiale (m/s):</value>
+  </data>
+  <data name="LblParallax" xml:space="preserve">
+    <value>Angle de parallaxe (arcsec):</value>
+  </data>
+  <data name="LblParsecs" xml:space="preserve">
+    <value>Distance (parsecs):</value>
+  </data>
+  <data name="LblLightYears" xml:space="preserve">
+    <value>Distance (années-lumière):</value>
+  </data>
+  <data name="LblKm" xml:space="preserve">
+    <value>Distance (km):</value>
+  </data>
+  <data name="LblCelsiusFull" xml:space="preserve">
+    <value>Température (°C):</value>
+  </data>
+  <data name="LblKelvin" xml:space="preserve">
+    <value>Température (K):</value>
+  </data>
+  <data name="LblMass" xml:space="preserve">
+    <value>Masse du trou noir (kg):</value>
+  </data>
+  <data name="LblRadius" xml:space="preserve">
+    <value>Rayon de Schwarzschild (m):</value>
+  </data>
+  <data name="BtnCalculateVelocity" xml:space="preserve">
+    <value>Calculer la vitesse</value>
+  </data>
+  <data name="BtnCalculateDistance" xml:space="preserve">
+    <value>Calculer la distance</value>
+  </data>
+  <data name="BtnConvertTemperature" xml:space="preserve">
+    <value>Convertir la température</value>
+  </data>
+  <data name="BtnCalculateHorizon" xml:space="preserve">
+    <value>Calculer l’horizon</value>
+  </data>
+  <data name="MsgInvalidInput" xml:space="preserve">
+    <value>Entrée invalide</value>
+  </data>
+  <data name="MsgOutOfRange" xml:space="preserve">
+    <value>Valeur hors limites</value>
+  </data>
+  <data name="MsgServerError" xml:space="preserve">
+    <value>Erreur du serveur</value>
+  </data>
+  <data name="StatusReady" xml:space="preserve">
+    <value>Prêt</value>
+  </data>
+  <data name="MsgInvalidObserved" xml:space="preserve">
+    <value>Longueur d'onde observée invalide. Veuillez entrer une valeur numérique</value>
+  </data>
+  <data name="MsgInvalidRest" xml:space="preserve">
+    <value>Longueur d'onde au repos invalide. Veuillez entrer une valeur numérique</value>
+  </data>
+  <data name="MsgRestZero" xml:space="preserve">
+    <value>La longueur d'onde au repos ne peut pas être zéro — cela causerait une division par zéro dans la formule Doppler.</value>
+  </data>
+  <data name="MsgInvalidParallax" xml:space="preserve">
+    <value>Angle de parallaxe invalide. Veuillez entrer une valeur numérique en arcsecondes (ex. 0.75).</value>
+  </data>
+  <data name="MsgParallaxRange" xml:space="preserve">
+    <value>L'angle de parallaxe doit être supérieur à zéro. Un angle nul ou négatif n'a aucune signification physique.</value>
+  </data>
+  <data name="MsgInvalidCelsius" xml:space="preserve">
+    <value>Température invalide. Veuillez entrer une valeur numérique en Celsius </value>
+  </data>
+  <data name="MsgCelsiusRange" xml:space="preserve">
+    <value>La température est inférieure au zéro absolu (-273,15°C). Veuillez entrer une valeur de -273,15 ou supérieure.</value>
+  </data>
+  <data name="MsgInvalidMass" xml:space="preserve">
+    <value>Masse invalide. Veuillez entrer une valeur numérique en kilogrammes</value>
+  </data>
+  <data name="MsgMassRange" xml:space="preserve">
+    <value>La masse doit être supérieure à zéro. Un trou noir ne peut pas avoir une masse nulle ou négative.</value>
+  </data>
+  <data name="AboutMessage" xml:space="preserve">
+    <value>Système de Traitement Astronomique\nApplication Client\nSupporte le changement de langue et la personnalisation.</value>
+  </data>
+  <data name="AboutTitle" xml:space="preserve">
+    <value>Informations sur l'application</value>
+  </data>
+  <data name="MsgServerUnavailable" xml:space="preserve">
+    <value>Le serveur n'est pas disponible. Assurez-vous que ServerApp est en cours d'exécution.</value>
+  </data>
+  <data name="MsgOutOfRangeTitle" xml:space="preserve">
+    <value>Hors limites</value>
+  </data>
+  <data name="MsgInputError" xml:space="preserve">
+    <value>Erreur de saisie</value>
+  </data>
+</root>
