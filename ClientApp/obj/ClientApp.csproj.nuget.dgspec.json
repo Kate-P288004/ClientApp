@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\P288004\\Desktop\\AstroAt2\\ClientApp\\ClientApp.csproj": {}
+    "C:\\Users\\kateo\\OneDrive\\Desktop\\AstroAT3\\ClientApp\\ClientApp\\ClientApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\P288004\\Desktop\\AstroAt2\\ClientApp\\ClientApp.csproj": {
+    "C:\\Users\\kateo\\OneDrive\\Desktop\\AstroAT3\\ClientApp\\ClientApp\\ClientApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\P288004\\Desktop\\AstroAt2\\ClientApp\\ClientApp.csproj",
+        "projectUniqueName": "C:\\Users\\kateo\\OneDrive\\Desktop\\AstroAT3\\ClientApp\\ClientApp\\ClientApp.csproj",
         "projectName": "ClientApp",
-        "projectPath": "C:\\Users\\P288004\\Desktop\\AstroAt2\\ClientApp\\ClientApp.csproj",
-        "packagesPath": "C:\\Users\\P288004\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\P288004\\Desktop\\AstroAt2\\ClientApp\\obj\\",
+        "projectPath": "C:\\Users\\kateo\\OneDrive\\Desktop\\AstroAT3\\ClientApp\\ClientApp\\ClientApp.csproj",
+        "packagesPath": "C:\\Users\\kateo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\kateo\\OneDrive\\Desktop\\AstroAT3\\ClientApp\\ClientApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\P288004\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\kateo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -30,8 +30,7 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0-windows": {
-            "framework": "net10.0-windows7.0",
+          "net10.0-windows7.0": {
             "targetAlias": "net10.0-windows",
             "projectReferences": {}
           }
@@ -49,13 +48,12 @@
         "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
-        "net10.0-windows": {
-          "framework": "net10.0-windows7.0",
+        "net10.0-windows7.0": {
           "targetAlias": "net10.0-windows",
           "dependencies": {
             "Google.Protobuf": {
               "target": "Package",
-              "version": "[3.34.1, )"
+              "version": "[3.34.0, )"
             },
             "Grpc.Net.Client": {
               "target": "Package",
@@ -87,10 +85,7 @@
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             },
-            "Microsoft.WindowsDesktop.App.WindowsForms": {
-              "privateAssets": "none"
-            },
-            "Microsoft.WindowsDesktop.App.WPF": {
+            "Microsoft.WindowsDesktop.App": {
               "privateAssets": "none"
             }
           },

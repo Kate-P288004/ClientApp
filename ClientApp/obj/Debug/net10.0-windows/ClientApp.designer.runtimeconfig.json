@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\P288004\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\P288004\\.nuget\\packages",
+      "C:\\Users\\kateo\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\kateo\\.nuget\\packages",
       "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
     ],
     "configProperties": {
